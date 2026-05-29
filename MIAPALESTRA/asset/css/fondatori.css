@@ -1,0 +1,214 @@
+.header-fondatori{
+    background-color: #111;
+    padding: 20px 20px 40px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.35);
+}
+
+.top-bar{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.header-fondatori h1{
+    font-size: 42px;
+    color: #e4f4f5;
+    letter-spacing: 1px;
+}
+
+.contenuto-fondatori{
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.introduzione{
+    max-width: 950px;
+    margin: 0 auto 60px auto;
+    text-align: center;
+    background-color: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 30px;
+    line-height: 1.8;
+    color: #e4e4e4;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.20);
+}
+
+.principale{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.card-fondatore{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: linear-gradient(135deg, #2a2a2a, #202020);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.30);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-fondatore:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.35);
+}
+
+.foto-fondatore{
+    flex: 0 0 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto-fondatore img{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid #0c6b74;
+    background-color: #111;
+}
+
+.testo-fondatore{
+    flex: 1;
+}
+
+.testo-fondatore h2{
+    font-size: 34px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.testo-fondatore h3{
+    font-size: 18px;
+    color: #7ed6df;
+    margin-bottom: 20px;
+}
+
+.testo-fondatore p{
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e5e5e5;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 768px){
+  .contenuto-fondatori{
+    width: 94%;
+    margin: 40px auto;
+  }
+
+  .introduzione{
+    padding: 22px 18px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .card-fondatore{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 22px 18px;
+    gap: 20px;
+  }
+
+  .foto-fondatore{
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .foto-fondatore img{
+    width: 180px;
+    height: 180px;
+  }
+
+  .testo-fondatore{
+    width: 100%;
+    flex: unset;
+  }
+
+  .testo-fondatore h2{
+    font-size: 28px;
+  }
+
+  .testo-fondatore h3{
+    font-size: 17px;
+    margin-bottom: 16px;
+  }
+
+  .testo-fondatore p{
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 480px){
+  .header-fondatori{
+    padding: 18px 14px 30px 14px;
+  }
+
+  .header-fondatori h1{
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .top-bar{
+    margin-bottom: 22px;
+  }
+
+  .menu-toggle{
+    font-size: 24px;
+    padding: 8px 14px;
+  }
+
+  .menu-laterale{
+    top: 58px;
+    min-width: 170px;
+    max-width: 88vw;
+    padding: 10px;
+  }
+
+  .contenuto-fondatori{
+    width: 95%;
+    margin: 30px auto;
+  }
+
+  .introduzione{
+    padding: 18px 14px;
+    border-radius: 16px;
+  }
+
+  .card-fondatore{
+    padding: 18px 14px;
+    border-radius: 18px;
+    gap: 16px;
+  }
+
+  .foto-fondatore img{
+    width: 150px;
+    height: 150px;
+  }
+
+  .testo-fondatore h2{
+    font-size: 24px;
+  }
+
+  .testo-fondatore h3{
+    font-size: 16px;
+  }
+
+  .testo-fondatore p{
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
